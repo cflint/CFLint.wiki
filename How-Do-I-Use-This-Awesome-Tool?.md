@@ -1,4 +1,4 @@
-<p>Basic Usage</p>
+<p><b>Basic Usage</b></p>
 <p>
 
 </p>
