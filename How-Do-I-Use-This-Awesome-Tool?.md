@@ -3,5 +3,5 @@
 
 </p>
 <p>
-<i>more coming soon</i>
+<i>Coming soon</i>
 </p>
