@@ -1,1 +1,1 @@
-Welcome to the CFLint wiki!
+<p><b>Welcome to the CFLint wiki!</b></p>
