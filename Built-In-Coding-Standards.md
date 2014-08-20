@@ -3,7 +3,7 @@
 
 Note, most of these apply equally to cfscript and CFML.
 
-### MISSING_VAR
+**MISSING_VAR**
 
 Variable assigned without a scope. This puts in a large scope that is usually intended. Suggest using the 'var name' statement of explicit 'LOCAL.name' statement.
 
@@ -11,12 +11,12 @@ Variable assigned without a scope. This puts in a large scope that is usually in
       <cfset unsafeVar = 123>
     </cffunction>
 
-### QUERYNEW_DATATYPE
+**QUERYNEW_DATATYPE**
 
 QueryNew should specify the datatypes of the columns.
 
     <cfset var qry = QueryNew('SomeColum','VarChar')>
-### ARG_VAR_CONFLICT
+**ARG_VAR_CONFLICT**
 
 Variable is varr'd with the same name as one of the arguments. This is confusing or incorrect.
 
@@ -24,7 +24,7 @@ Variable is varr'd with the same name as one of the arguments. This is confusing
       <cfargument name="arg1">
       <cfset var arg1 = 123>
     </cffunction>
-### ARG_VAR_MIXED
+**ARG_VAR_MIXED**
 
 Variable referenced both as an unscoped (local) and an argument. Code should consistently use one or the other.
 
@@ -33,21 +33,21 @@ Variable referenced both as an unscoped (local) and an argument. Code should con
       <cfset arg1 = 123>
       <cfset var y = arguments.arg1>
     </cffunction>
-### ARG_DEFAULT_MISSING
+**ARG_DEFAULT_MISSING**
 
 Arguments that are not required should specify a default value (@default)
 
     <cffunction name="function1">
       <cfargument name="arg1" required="false" default="somestring"/>
     </cffunction>
-### OUTPUT_ATTR
+**OUTPUT_ATTR**
 
 Functions should specify @output="false"
 
     <cffunction name="function1" output="false">
     ..
     </cffunction>
-### QUERYPARAM_REQ
+**QUERYPARAM_REQ**
 
     <cfquery name=\"LOCAL.categories\">
        SELECT * FROM product_categories p
