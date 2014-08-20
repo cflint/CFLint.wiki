@@ -1,6 +1,3 @@
-## Warning Codes
-
-
 Note, most of these apply equally to cfscript and CFML.
 
 **MISSING_VAR**
