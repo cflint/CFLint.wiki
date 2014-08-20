@@ -8,7 +8,7 @@ A static code analysis tool for ColdFusion (in the spirit of FindBugs and Lint)
 
 **Can you use it today? Functional? Yes**
 **Mature, flawless? No, you can help:**
-* **Report an [issue](https://github.com/ryaneberly/CFLint/issues/new)**
+* **Report an [issue](https://github.com/cflint/CFLint/issues/new)**
 * **Join the mailing list on Nabble [CFLint](http://cflint.2337369.n4.nabble.com/)**
 
 To build, it is recommended you read the [build-instructions](https://github.com/cflint/CFLint/blob/master/build-instructions.md).
