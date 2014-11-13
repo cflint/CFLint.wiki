@@ -32,3 +32,23 @@ Ray Camden created a [CFBuilder](http://www.adobe.com/products/coldfusion-builde
     cflint --folder c:\source\cfmx
     cflint-ui
     cflint --help
+
+## Requirements/Dependencies
+
+    You will need to have:
+          A JDK (not JRE) installed because you also 
+          Maven (apache-maven-3.2.3.zip) from org.apapche
+	  gpg4Win.zip	[PGP software] - if you require GPG signing
+	  log4j configured on your machine
+
+
+
+	Ensure your Java is at a suitable version (minimum 1.6, 1.7 preferred)
+	Ensure you have a Java SDK available (Maven can't build off a JRE alone)
+	Install Win4GPG (or Mac equivalent)
+	Create a PGP Certificate (Maven finds it automatically when building CFlint and requires it)
+	Install Maven (again alter the M2_HOME and/or M2 env.vars) Excellent instructions on the Maven site
+	Download and unzip CFLint.zip (from GitHub) or use Git to install - whatever your preference
+	Run <CFLint-master folder>mvn clean install
+
+	Check build output for errors - should see BUILD SUCCESSFUL at the end 
