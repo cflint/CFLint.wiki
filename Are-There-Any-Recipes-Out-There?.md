@@ -2,7 +2,7 @@
 <ol>
 <li><h4>Filtering out specific message codes in specific folders</h4></li>
 <p>
-To filter out the GLOBAL_VAR messages in the 'some\package\location\' folder, add the following to cfexclude.json</p>
+To filter out the GLOBAL_VAR messages in the 'some\package\location\' folder, add the following to cflintexclude.json</p>
 <b>Windows</b>
 <pre>
 <code>
