@@ -1,0 +1,7 @@
+### Maven Include (or get from search.maven.org)
+
+    <dependency>
+        <groupId>com.github.cflint</groupId>
+        <artifactId>CFLint</artifactId>
+        <version>0.4</version>
+    </dependency>
