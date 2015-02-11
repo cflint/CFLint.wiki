@@ -67,7 +67,3 @@
         <excludes code="MISSING_VAR" />
         <excludes code="AVOID_USING_CFDUMP_TAG" />
     </config>
-
-**A CFXTagChecker 'className'** rule will match a regex string passed into it finding any CFML tags. In the example, CFScriptTagChecker looks for any <script> tag and warns that a custom tag should be used instead.
-
-**'excludes code'** removes any default codes matching the string
