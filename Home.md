@@ -4,6 +4,11 @@
 ***
 
 
+## Quick Trial
+
+  Looking for a quick trial run with CFLint? Download the latest jar (CFLint-0.4-all.jar) from search.maven.org. It includes everything you need. Just run it as a regular jar from your command line. For many, this is all you may need.
+
+
 ## Requirements/Dependencies
 
     You will need to have:
