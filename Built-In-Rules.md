@@ -5,7 +5,7 @@
 _message: "Not having a Default statement defined for a switch could pose potential issues"_
 
 * **CFTagLowercaseChecker** _message: "Tag <" + cfTag + "> should be written in lowercase or camelCase for consistency in code."_
-* CFTagUppercaseChecker
+* **CFTagUppercaseChecker** _message: "Tag <" + cfTag + "> should be written in uppercase or camelCase for consistency in code."_
 * CFXTagChecker
 * **FunctionLengthChecker** _message: "Function is ' + total + ' lines. Should be less than ' + LENGTH_THRESHOLD + ' lines."_
 * GlobalVarChecker
