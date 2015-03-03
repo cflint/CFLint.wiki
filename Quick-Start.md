@@ -1,4 +1,3 @@
-## Quick Start
 ### Requirements
    *Java 1.6 or higher
 
