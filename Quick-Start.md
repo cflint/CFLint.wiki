@@ -4,7 +4,7 @@
 ### Download [latest](http://search.maven.org/remotecontent?filepath=com/github/cflint/CFLint/0.4/CFLint-0.4-all.jar) jar from [here](http://search.maven.org/#artifactdetails%7Ccom.github.cflint%7CCFLint%7C0.4%7Cjar)
 
 ### Run Command
- C:> java -jar CFLint-0.4-all.jar -folder <baseCFFolder>
+ C:> java -jar CFLint-0.4-all.jar -folder &lt;baseCFFolder&gt;
 #### OR
  C:> java -jar CFLint-0.4-all.jar -ui
 
