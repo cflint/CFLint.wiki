@@ -8,3 +8,6 @@
 <font size="2">
 <p>If you have Maven properly configured, you should see it downloading multiple items. This is good. If you run into a <i>"BUILD FAILURE"</i> please let us know.</p>
 </font>
+
+<p><b>On Arch Linux</b></p>
+<p>A package has been set up in the Arch User Repository: <a href="https://aur.archlinux.org/packages/cflint-git">https://aur.archlinux.org/packages/cflint-git</a></p>
