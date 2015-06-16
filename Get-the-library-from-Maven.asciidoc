@@ -3,7 +3,7 @@
     <dependency>
         <groupId>com.github.cflint</groupId>
         <artifactId>CFLint</artifactId>
-        <version>0.4</version>
+        <version>0.5</version>
     </dependency>
 
 *Or Always Use the Latest*
