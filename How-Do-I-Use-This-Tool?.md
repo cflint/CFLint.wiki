@@ -7,7 +7,7 @@
 ### Usage
 
     cflint -folder c:\source\cfmx
-    cflint-ui
+    cflint -ui
     cflint -help
 ### Stand-alone Jar
 
