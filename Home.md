@@ -10,8 +10,9 @@
 
 
 ## Requirements/Dependencies
+    For running it, you just need a Java JRE (1.6+)
 
-    You will need to have:
+    For building from source, you will need to have:
      * A JDK (not JRE) installed  
      * Maven (apache-maven-3.2.3.zip) from apache.org
      * gpg4Win.zip [PGP software]-should you require GPG 
