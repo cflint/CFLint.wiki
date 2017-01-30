@@ -26,7 +26,9 @@
   note: Newer version of CFLint may not require this
 * Install Maven (again alter the M2_HOME and/or M2 env.vars) (excellent instructions on the Maven site)
 * Download and unzip CFLint.zip (from GitHub) or use Git to install
-    `**git clone https://github.com/cflint/CFLint.git**`
+    
+       `git clone https://github.com/cflint/CFLint.git`
+
 * Run &lt;CFLint-master folder&gt;mvn clean install
 
 	Check build output for errors - should see BUILD SUCCESSFUL at the end
