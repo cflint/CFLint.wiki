@@ -6,7 +6,7 @@
 
 ## Quick Trial
 
-  Looking for a quick trial run with CFLint? Download the latest jar (CFLint-0.4-all.jar) from [search.maven.org](http://mvnrepository.com/artifact/com.github.cflint/CFLint). It includes everything you need. Just run it as a regular jar from your command line. For many, this is all you will need.
+  Looking for a quick trial run with CFLint? Download the latest jar (CFLint-0.11.0-all.jar) from [search.maven.org](http://mvnrepository.com/artifact/com.github.cflint/CFLint). It includes everything you need. Just run it as a regular jar from your command line. For many, this is all you will need.
 
 
 ## Requirements/Dependencies
