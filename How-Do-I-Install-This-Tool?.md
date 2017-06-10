@@ -1,3 +1,12 @@
+Update:
+This project is built by Gradle (though Maven is still supported for legacy reasons).
+* Install the Java JDK, and make sure it is in your sys path.
+* Pull the cflint repo  https://github.com/cflint/CFLint.git
+* From the cflint folder run **gradlew build**
+
+
+----------------------------------------------
+
 <p><b>Install Maven</b></p>
 
 <p>
