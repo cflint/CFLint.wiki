@@ -111,4 +111,9 @@
 * UnusedArgumentChecker  
     * UNUSED_METHOD_ARGUMENT - Unused method argument.  
 * CFCompareVsAssignChecker  
-    * COMPARE_INSTEAD_OF_ASSIGN - Using comparison where assignment was probably meant.  
+    * COMPARE_INSTEAD_OF_ASSIGN - Using comparison where assignment was probably meant. 
+
+Also:
+
+* UnknownCategory
+    * AVOID_EMPTY_FILES - Reports on empty (and therefore probably unnecessary) files. 
