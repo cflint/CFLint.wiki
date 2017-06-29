@@ -1,5 +1,3 @@
-# Installing CFLint & Sublime Linter Plugin
-
 ## Maven
 (Optional) if Apache Maven is not already installed:
 1. Download Maven:
