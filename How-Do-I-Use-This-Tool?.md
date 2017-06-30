@@ -1,8 +1,10 @@
 <p><b>Basic Usage</b></p>
 <p>
+
 ### Quick Start
 
-    cflint -folder <somefolder> 
+ 
+java -jar CFLint-1.1.0.jar -folder <somefolder>
     open cflint-result.html in your browser
 ### Usage
 
