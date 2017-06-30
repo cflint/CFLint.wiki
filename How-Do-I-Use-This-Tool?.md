@@ -4,7 +4,8 @@
 ### Quick Start
 
  
-java -jar CFLint-1.1.0.jar -folder <somefolder>
+    java -jar CFLint-1.1.0.jar -folder <somefolder>
+
     open cflint-result.html in your browser
 ### Usage
 
