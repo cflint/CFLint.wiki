@@ -9,9 +9,8 @@
     open cflint-result.html in your browser
 ### Usage
 
-    cflint -folder c:\source\cfmx
-    cflint -ui
-    cflint -help
+    java -jar CFLint-1.1.0.jar-folder c:\source\cfmx
+    java -jar CFLint-1.1.0.jar-help
 ### Stand-alone Jar
 
     -config              list of rules in config file  
