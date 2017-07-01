@@ -8,8 +8,8 @@
 7. Create a script file in the directory with the JAR.  
   [Windows] Name file `cflint.bat` and place the following text in it (using example location):  
   `java -jar "C:\Program Files\CFLint\CFLint-1.1.0-all.jar" %*`  
-  [Unix] Name file `cflint` and place the following text in it (using example location): 
-    `#!/bin/sh`
+  [Unix] Name file `cflint` and place the following text in it (using example location):  
+    `#!/bin/sh`  
     `java -jar /home/username/.cflint/CFLint-1.1.0-all.jar`
 
 ## Rule criteria
