@@ -3,7 +3,7 @@
 2. Install Sublime package [SublimeText-CFML](https://github.com/jcberquist/sublimetext-cfml)
 3. Install Sublime package [SublimeLinter](http://sublimelinter.readthedocs.io/en/latest/installation.html)
 4. Install Sublime package [SublimeLinter-contrib-CFLint](https://github.com/ckaznocha/SublimeLinter-contrib-CFLint)
-5. Create a script file as described replacing the example JAR path with your actual path:  
+5. Create a script file as described below replacing the example JAR path with your actual path:  
   [Windows] Name file `cflint.bat` and place the following text in it:  
   `java -jar "C:\Program Files\CFLint\CFLint-1.1.0-all.jar" %*`  
   [Unix] Name file `cflint` and place the following text in it:  
