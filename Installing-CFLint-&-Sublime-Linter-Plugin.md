@@ -3,14 +3,13 @@
 2. Install Sublime package [SublimeText-CFML](https://github.com/jcberquist/sublimetext-cfml)
 3. Install Sublime package [SublimeLinter](http://sublimelinter.readthedocs.io/en/latest/installation.html)
 4. Install Sublime package [SublimeLinter-contrib-CFLint](https://github.com/ckaznocha/SublimeLinter-contrib-CFLint)
-5. Take note of the path to the CFLint JAR (e.g. `C:\Program Files\CFLint\CFLint-1.1.0-all.jar`)
-6. Open SublimeLinter user settings and under `user/paths` add the directory path in which the JAR is installed to the array for your operating system (e.g. `"windows": ["C:\\Program Files\\CFLint"]`)
-7. Create a script file in the directory with the JAR.  
-  [Windows] Name file `cflint.bat` and place the following text in it (using example location):  
+5. Create a script file as described replacing the example JAR path with your actual path:  
+  [Windows] Name file `cflint.bat` and place the following text in it:  
   `java -jar "C:\Program Files\CFLint\CFLint-1.1.0-all.jar" %*`  
-  [Unix] Name file `cflint` and place the following text in it (using example location):  
+  [Unix] Name file `cflint` and place the following text in it:  
     `#!/bin/sh`  
     `java -jar /home/username/.cflint/CFLint-1.1.0-all.jar`
+6. Open SublimeLinter user settings and under `user/paths` add the directory path in which the above script is located to the array for your operating system (e.g. `"windows": ["C:\\Program Files\\CFLint"]`)
 
 ## Rule criteria
 The **SublimeLinter-contrib-CFLint** package includes a `cflintrc.xml` that can be modified for custom rule criteria. More about that file can be found at [Include Exclude Rules Using External XML File](https://github.com/cflint/CFLint/wiki/Include-Exclude-Rules-Using-External-XML-File).
