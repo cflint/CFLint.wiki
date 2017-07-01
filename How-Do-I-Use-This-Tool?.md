@@ -1,17 +1,17 @@
-<p><b>Basic Usage</b></p>
-<p>
-
 ### Quick Start
 
  
-    java -jar CFLint-1.1.0.jar -folder <somefolder>
+    java -jar <jar path> -folder <somefolder>
 
     open cflint-result.html in your browser
-### Usage
 
-    java -jar CFLint-1.1.0.jar-folder c:\source\cfmx
-    java -jar CFLint-1.1.0.jar-help
-### Stand-alone Jar
+### Examples
+
+    java -jar CFLint-1.1.0-all.jar -help
+    java -jar CFLint-1.1.0-all.jar -folder c:\source\cfmx
+    java -jar CFLint-1.1.0-all.jar -file c:\source\cfmx\index.cfm
+
+### Command-line options
 
     -config              list of rules in config file  
     -configfile <arg>    specify the location of the config file  
