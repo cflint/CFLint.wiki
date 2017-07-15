@@ -1,3 +1,6 @@
+*** Note: deprecated page - this content moves into README with release of CFLint 1.2.0 and will be removed.
+*** Please do NOT edit anymore, see @TheRealAgentK for any content changes
+
 Update:
 This project is built by Gradle (though Maven is still supported for legacy reasons).
 
