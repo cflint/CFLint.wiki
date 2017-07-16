@@ -1,3 +1,7 @@
+*** Note: deprecated page - this content moves into README with release of CFLint 1.2.0 and will be removed.   
+*** Please do NOT edit anymore, see @TheRealAgentK for any content changes
+
+
 <p><h2>Recipes</h2></p>
 <ol>
 <li><h4>Filtering out specific message codes in specific folders</h4></li>
