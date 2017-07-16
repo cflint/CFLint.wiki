@@ -1,3 +1,7 @@
+*** Note: deprecated page - this content moves into README with release of CFLint 1.2.0 and will be removed.   
+*** Please do NOT edit anymore, see @TheRealAgentK for any content changes
+
+
 Create a file in the folder called .cflintrc
 
 the includes field is ignored if it is an empty list, so simply add a single item to it for which nothing matches
