@@ -1,4 +1,3 @@
-*** Note: deprecated page - this content moves into README with release of CFLint 1.2.0 and will be removed.
-*** Please do NOT edit anymore, see @TheRealAgentK for any content changes
+This page is deprecated and will be removed in the future. 
 
-TODO
+For build, setup and user documentation, please refer to [README.md](/cflint/CFLint/blob/master/README.md) in the project's root directory.
