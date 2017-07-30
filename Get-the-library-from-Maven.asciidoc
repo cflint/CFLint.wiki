@@ -1,37 +1,3 @@
-*** Note: deprecated page - this content moves into README with release of CFLint 1.2.0 and will be removed.    
-*** Please do NOT edit anymore, see @TheRealAgentK for any content changes
+This page is deprecated and will be removed in the future. 
 
-
-
-### Maven Include (or get from search.maven.org)
-
-    <dependency>
-        <groupId>com.github.cflint</groupId>
-        <artifactId>CFLint</artifactId>
-        <version>0.5</version>
-    </dependency>
-
-*Or Always Use the Latest*
-
-    <dependency>
-        <groupId>com.github.cflint</groupId>
-        <artifactId>CFLint</artifactId>
-        <version>LATEST</version>
-    </dependency>
-
-*For Snapshots (add the following to your pom)*
-
-	<profiles>
-		<profile>
-			<id>allow-snapshots</id>
-			<activation><activeByDefault>true</activeByDefault></activation>
-			<repositories>
-				<repository>
-					<id>snapshots-repo</id>
-					<url>https://oss.sonatype.org/content/repositories/snapshots</url>
-					<releases><enabled>false</enabled></releases>
-					<snapshots><enabled>true</enabled></snapshots>
-				</repository>
-			</repositories>
-		</profile>
-	</profiles>
+For build, setup and user documentation, please refer to [README.md](/cflint/CFLint/blob/master/README.md) in the project's root directory.
